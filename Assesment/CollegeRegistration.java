@@ -98,12 +98,12 @@ public class CollegeEvent {
         int ch, id;
 
         do {
-            System.out.println("\n1. Register at Beginning");
-            System.out.println(" Register at End");
-            System.out.println(" Cancel Registration");
-            System.out.println(" Search Registration");
-            System.out.println(" Display Registrations");
-            System.out.println(" Exit");
+            System.out.println("1. Register at Beginning");
+            System.out.println("2. Register at End");
+            System.out.println("3. Cancel Registration");
+            System.out.println("4. Search Registration");
+            System.out.println("5. Display Registrations");
+            System.out.println("6. Exit");
             System.out.print("Enter Choice: ");
 
             ch = sc.nextInt();
